@@ -120,9 +120,9 @@ const translations = {
         accommodationTitle: "Accommodation",
 
         accommodationText:
-            "We will arrange a hotel for you from January 27th " +
-            "to January 28th, 2027. Hotel information will be added soon.",
-
+            "We have arranged accommodation at JC Residency from January 27th to January 28th, 2027. "+
+            "The hotel address is 14, Lady Doak College Road, Chinna Chokikulam, Madurai, Tamil Nadu 625002. ",
+        accommodationLink: "View location on Google Maps ↗", 
         transportTitle: "Transport",
 
         transportText:
@@ -467,10 +467,10 @@ const translations = {
         faq5Question:
             "Where are we staying?",
 
-        faq5Answer:
-            "We will arrange a hotel for you from January 27th to " +
-            "January 28th, 2027. Please let us know if you need any " +
-            "assistance finding a hotel in Madurai if you plan to arrive earlier.",
+        faq5Answer: "We have arranged accommodation for you at JC Residency from January 27th to January 28th, 2027. "+
+            "Address: 14, Lady Doak College Road, Chinna Chokikulam, Madurai, Tamil Nadu 625002. "+
+            "If you would like to stay before or after these dates, "+
+            "please contact the hotel directly through their official website or by email to arrange additional nights.",
         faq6Question:
             "Do you have any recommendations for less spicy food?",
         faq6Answer: 
@@ -655,9 +655,9 @@ const translations = {
             "Hébergement",
 
         accommodationText:
-            "Nous réserverons un hôtel pour vous du 27 au 28 janvier 2027. " +
-            "Les informations concernant l'hôtel seront ajoutées prochainement.",
-
+            "Nous avons réservé votre hébergement au JC Residency du 27 au 28 janvier 2027. "+
+            "L'hôtel se trouve au 14, Lady Doak College Road, Chinna Chokikulam, Madurai, Tamil Nadu 625002." ,
+        accommodationLink: "Voir sur Google Maps ↗", 
         transportTitle:
             "Transports",
 
@@ -1016,9 +1016,10 @@ const translations = {
             "Où allons-nous séjourner ?",
 
         faq5Answer:
-            "Nous réserverons un hôtel pour vous du 27 au 28 janvier 2027. " +
-            "Si vous prévoyez d'arriver plus tôt et avez besoin d'aide pour " +
-            "trouver un hôtel à Madurai, n'hésitez pas à nous le faire savoir.",
+            "Nous avons réservé votre hébergement au JC Residency du 27 au 28 janvier 2027. " +
+            "Adresse : 14, Lady Doak College Road, Chinna Chokikulam, Madurai, Tamil Nadu 625002. " +
+            "Si vous souhaitez séjourner à l'hôtel avant ou après ces dates, "+
+            "veuillez contacter directement l'hôtel via son site officiel ou par e-mail afin de réserver des nuits supplémentaires. ",
         
         faq6Question:
             "Avez-vous des recommandations pour des plats peu épicés ?",
